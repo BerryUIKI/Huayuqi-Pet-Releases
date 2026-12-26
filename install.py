@@ -17,4 +17,4 @@ if target.exists():
 target.mkdir(parents=True)
 for name in ("pet.json", "spritesheet.webp"):
     shutil.copyfile(source / name, target / name)
-print(f"Installed in {target}. Refresh Settings > Pets and select Huayuqi.")
+print(f"Installed in {target}. Refresh Settings > Pets and select BerryUIKI.")
