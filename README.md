@@ -1,8 +1,8 @@
-# Huayuqi · Codex Desktop Pet
+# BerryUIKI · Codex Desktop Pet
 
-A pink-haired pixel companion in a sailor outfit. Huayuqi types while you work, waves, jumps and follows your gaze in compatible desktop clients.
+A pink-haired pixel companion in a sailor outfit. BerryUIKI types while you work, waves, jumps and follows your gaze in compatible desktop clients.
 
-![Huayuqi motion preview](preview.gif)
+![BerryUIKI motion preview](preview.gif)
 
 [Download the desktop ZIP](https://github.com/BerryUIKI/Huayuqi-Pet-Releases/releases/latest/download/huayuqi-desktop.zip) · [Website](https://berryuiki.com/en/creations/pets/huayuqi/) · [Release history](https://github.com/BerryUIKI/Huayuqi-Pet-Releases/releases)
 
@@ -13,7 +13,7 @@ A pink-haired pixel companion in a sailor outfit. Huayuqi types while you work, 
    - macOS: in Finder, press Command + Shift + G and enter `~/.codex/pets/`.
    - Windows: in File Explorer, enter `%USERPROFILE%\.codex\pets\`.
    - Custom configuration: use the `pets` folder inside your `CODEX_HOME`.
-3. In a compatible desktop app, open Settings → Pets, refresh and choose Huayuqi (displayed in Chinese).
+3. In a compatible desktop app, open Settings → Pets, refresh and choose BerryUIKI.
 
 Alternatively, from the extracted directory run `python3 install.py` on macOS or `py -3 install.py` on Windows with Python 3 installed. The installer checks both runtime files and refuses to overwrite an existing pet.
 
@@ -29,4 +29,4 @@ If the pet is missing, check that `pets/huayuqi/pet.json` and `pets/huayuqi/spri
 
 ## Licensing
 
-Only [install.py](install.py) is released under the [MIT license](LICENSE). Huayuqi and all artwork are © BerryUIKI, all rights reserved. [Free personal use terms](ARTWORK.md) apply. This independent project is not affiliated with OpenAI.
+Only [install.py](install.py) is released under the [MIT license](LICENSE). BerryUIKI and all artwork are © BerryUIKI, all rights reserved. [Free personal use terms](ARTWORK.md) apply. This independent project is not affiliated with OpenAI.
